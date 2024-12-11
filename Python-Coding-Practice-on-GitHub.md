@@ -1,3 +1,3 @@
-Looking for a place to practice Python coding? GitHub is the perfect platform to hone your skills! Explore open-source repositories, contribute to projects, and collaborate with other developers. You can also create your own projects, track progress, and share your code with the community.
+Looking for a place to [Python coding practice](https://www.codewars.com/)? GitHub is the perfect platform to hone your skills! Explore open-source repositories, contribute to projects, and collaborate with other developers. You can also create your own projects, track progress, and share your code with the community.
 
 GitHub offers a wealth of resources, from simple coding challenges to complex real-world applications, all designed to help you grow as a Python developer. Ready to take your Python practice to the next level? Start coding on GitHub today! for more info: https://www.codewars.com/
