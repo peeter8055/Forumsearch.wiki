@@ -1,0 +1,1 @@
+If you’re looking for a [keynote speaker at conference](https://www.vinceposcente.com/association-keynote-speaker-vince-poscente), Vince Poscente is an excellent choice. His talks combine Olympic speed skiing stories with corporate lessons, inspiring audiences and giving practical strategies for leadership, performance, and success.
