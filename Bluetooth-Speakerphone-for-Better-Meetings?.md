@@ -1,0 +1,3 @@
+Has anyone here tried using a [bluetooth speakerphone](https://www.wyrestorm.com/product/halo-60-speakerphone/) for regular meetings? I’ve been checking out the WyreStorm HALO 60 because it works both as a Bluetooth and USB speakerphone, which makes it easy to switch between a laptop and a phone. The 360° microphone pickup and full-duplex audio look solid for group discussions, and the built-in battery makes it convenient to move around without staying plugged in all the time.
+
+I’m considering it mainly for small team calls and occasional client meetings. If anyone has used it or something similar, how’s the overall clarity and performance during longer calls?
