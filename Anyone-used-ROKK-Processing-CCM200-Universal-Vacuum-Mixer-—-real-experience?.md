@@ -1,0 +1,3 @@
+I recently saw the [ROKK CCM200 Universal Vacuum](https://www.machineryworld.com/product/rokk-ccm200-vacuum-capable-universal-process-mixer-year-2022/) Mixer listed — a 200-L universal cooker-cooler-mixer that’s vacuum-capable and seems very versatile. It reportedly handles up to ~170 L per batch, with batch times around 8–12 minutes, does mixing, emulsifying, heating (via steam or jacket), cooling, vacuum cooking/deaeration, and even homogenising — so it’s marketed for processed cheese, sauces, dressings, confectionery fillings, mayonnaise, etc. 
+
+If anyone here has used a CCM200 (or similar ROKK vacuum mixer) in real production — how has the performance been: reliability, ease of cleaning, vacuum cooking/ deaeration efficiency, and consistency across batches?
