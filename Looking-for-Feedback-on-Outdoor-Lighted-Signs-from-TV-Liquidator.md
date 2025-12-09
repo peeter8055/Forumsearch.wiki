@@ -1,0 +1,3 @@
+Has anyone here tried [outdoor lighted signs](https://www.tvliquidator.com/full-color-led-signs) from TV Liquidator? I’ve been checking out their LED sign options, and they seem like a great way to boost visibility for storefronts and businesses. The signs look bright, durable, and designed to handle different weather conditions, which is a big plus for long-term outdoor use.
+
+If you’ve installed one, how was the brightness, reliability, and overall performance? I’m considering getting one and would appreciate any real-world feedback.
